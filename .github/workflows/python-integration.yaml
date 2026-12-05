@@ -125,8 +125,8 @@ jobs:
             app/log/
             artifacts/
             log/
-            test/volumes/log/
-            test/volumes/artifacts/
+            test/volumes/
+            test/volumes/
 
       - name: log file check
         if: success() || failure()
