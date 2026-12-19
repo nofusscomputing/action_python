@@ -88,6 +88,7 @@ jobs:
           CENTURION_POSTGRES_IMAGE_TAG: ${{ matrix.postgres-version }}
         run: |
           export CENTURION_IMAGE_TAG=${GITHUB_SHA};
+          python -m pip install -e .;
           make test-integration
 
 
