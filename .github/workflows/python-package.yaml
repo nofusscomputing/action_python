@@ -20,3 +20,5 @@ jobs:
 
 
       - uses: hynek/build-and-inspect-python-package@v2
+        with:
+          skip-sdist: true
